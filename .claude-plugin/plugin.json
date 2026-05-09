@@ -1,0 +1,7 @@
+{
+  "name": "cycle-trading",
+  "displayName": "Cycle Trading Co-Pilot",
+  "description": "Live trading assist voor NAS100 day trading. Cycle bias context, OB-confluence entry-check, ICT/SMC Setup E v2 begeleiding, risk calculator, sessie-log. Gebouwd op gevalideerde edges: OB-confluence (+8.31R OOS, 47% WR) en Setup E v2 (61.3% WR, PF 2.42, 70d NQ M15). Slash commands: /session-start, /entry-check, /risk-calc, /trade-log, /session-end.",
+  "version": "1.0.0",
+  "author": "Mojo"
+}
